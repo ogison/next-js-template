@@ -1,0 +1,6 @@
+# pnpm 11 and later ignore the "pnpm" field in package.json,
+# so overrides must be defined here.
+overrides:
+  'brace-expansion@1': '1.1.13'
+  postcss: '8.5.11'
+  flatted: '3.4.2'
