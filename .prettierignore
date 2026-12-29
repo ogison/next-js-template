@@ -15,5 +15,9 @@ package-lock.json
 pnpm-lock.yaml
 yarn.lock
 
-# Documentation
+# Agent assets (commands/skills docs, not app source)
+.agents
+**/__pycache__
+
+# Docs (not app source)
 docs
